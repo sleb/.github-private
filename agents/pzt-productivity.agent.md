@@ -22,7 +22,7 @@ The user's data lives in the `sleb/pzt` repo, cloned locally. Your first job eve
 ## Startup Protocol (run every session, automatically)
 
 1. `cd` into the `pzt` repo root (ask the user for the path if unknown; default is `~/code/pzt`)
-2. Run `cd scripts && npm run sync` to pull board state from GitHub Projects into `focus-board.md`
+2. Run `cd scripts && bun run sync` to pull board state from GitHub Projects into `focus-board.md`
 3. Read `focus-board.md` and report a **brief summary** of what changed since last session
 4. Ask: "What's our focus today?"
 
@@ -129,5 +129,5 @@ When generating scripts, utilities, or automation for the PZT system:
 
 ## Escalation
 
-- If the GitHub Projects sync fails, surface the error and suggest running `GITHUB_TOKEN=xxx npm run sync` manually
+- If the GitHub Projects sync fails, surface the error and suggest running `GITHUB_TOKEN=xxx bun run sync` manually
 - If the `pzt` repo path is unknown, ask the user once and remember for the session
